@@ -1,0 +1,41 @@
+{
+  "name": "aicx-widget",
+  "version": "1.0.0",
+  "description": "AI-Driven Customer Support & Automation Widget",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev:server": "nodemon server.js",
+    "dev:widget": "vite",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:widget\"",
+    "build": "vite build",
+    "start": "node server.js",
+    "preview": "vite preview",
+    "postbuild": "echo 'Widget bundle built successfully!'"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "framer-motion": "^11.3.8",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "openai": "^4.55.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.4",
+    "vite": "^5.4.0"
+  }
+}
